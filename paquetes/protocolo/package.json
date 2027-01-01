@@ -15,6 +15,6 @@
     "@simplewebauthn/browser": "^13.3.0",
     "@teins/dominio": "workspace:*",
     "zod": "^4.6.6",
-    "zod-openapi": "^6.0.2"
+    "zod-openapi": "^6.0.3"
   }
 }
